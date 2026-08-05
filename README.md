@@ -1,7 +1,7 @@
 # MFC-Tool-A_Star-Team Project
 MFC 맵 에디터와 A* 경로탐색을 활용한 2D 타일 기반 게임 프로젝트입니다.
 
-
+<br>
 <div align="center">
   MFC 및 C++ 활용하여 직접 구현한 기능들의 샘플 코드입니다.<br><br>
  <img width="1326" height="587" alt="mfc" src="https://github.com/user-attachments/assets/e30dc723-4018-41ed-bd7c-f3766cb07153" />
