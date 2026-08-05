@@ -1,0 +1,208 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="소스 파일">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="헤더 파일">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="리소스 파일">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="00. MainGame">
+      <UniqueIdentifier>{95db274e-42c8-4444-bc51-a1322b5d0c5e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Mgr">
+      <UniqueIdentifier>{8ec208d3-97d0-46a6-9a1e-b57a36e91858}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Mgr\00. Device">
+      <UniqueIdentifier>{d057fa4e-5dd4-4c2d-aaef-16f62025b14b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Mgr\04. TimeMgr">
+      <UniqueIdentifier>{2fa0aa21-74c8-49ab-b92e-d0580df68352}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Mgr\03. ObjMgr">
+      <UniqueIdentifier>{9ffc5b42-31d3-4f81-baf0-a2105d1819d9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Mgr\03. ObjMgr\Obj">
+      <UniqueIdentifier>{71863111-bd58-4af3-8b5c-c803cebed2dc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Mgr\02. SceneMgr">
+      <UniqueIdentifier>{80c98d63-bc97-499e-a016-ac1d87c4a331}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Mgr\02. SceneMgr\Scene">
+      <UniqueIdentifier>{058562e0-1229-4ce3-89ff-a3e629dcf134}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Mgr\01. TextureMgr">
+      <UniqueIdentifier>{0145e638-46f4-4204-aeca-9e4b07fb3420}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Mgr\01. TextureMgr\Texture">
+      <UniqueIdentifier>{ab47268a-aee1-49c5-8ae8-22ecec22b342}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Mgr\02. SceneMgr\Scene\Stage">
+      <UniqueIdentifier>{2e9c974d-e13b-40e0-b277-6a1d5306dd7b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Mgr\03. ObjMgr\Obj\MyTerrain">
+      <UniqueIdentifier>{42e5a858-daf5-4e6c-acb0-74b1d9bfac29}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Mgr\03. ObjMgr\Obj\Player">
+      <UniqueIdentifier>{d4b56d79-a1e8-45ea-a3dc-b0d3c7957875}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Mgr\05. AstarMgr">
+      <UniqueIdentifier>{ba886cd6-2f43-4bc4-ad0b-eaceb388aacf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Mgr\02. SceneMgr\Scene\Stage2">
+      <UniqueIdentifier>{9e6e1d54-5c91-4e1c-a009-af6ae0096ca6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Mgr\03. ObjMgr\Obj\MyTerrain2">
+      <UniqueIdentifier>{6164073e-842a-4345-a72d-f2b803d53761}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="ReadMe.txt" />
+    <Text Include="..\Data\ImgPath.txt">
+      <Filter>00. MainGame</Filter>
+    </Text>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="stdafx.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="targetver.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="Resource.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="Client.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="MainGame.h">
+      <Filter>00. MainGame</Filter>
+    </ClInclude>
+    <ClInclude Include="Device.h">
+      <Filter>01. Mgr\00. Device</Filter>
+    </ClInclude>
+    <ClInclude Include="TimeMgr.h">
+      <Filter>01. Mgr\04. TimeMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="TextureMgr.h">
+      <Filter>01. Mgr\01. TextureMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="SceneMgr.h">
+      <Filter>01. Mgr\02. SceneMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="ObjMgr.h">
+      <Filter>01. Mgr\03. ObjMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="Obj.h">
+      <Filter>01. Mgr\03. ObjMgr\Obj</Filter>
+    </ClInclude>
+    <ClInclude Include="Scene.h">
+      <Filter>01. Mgr\02. SceneMgr\Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="SingleTexture.h">
+      <Filter>01. Mgr\01. TextureMgr\Texture</Filter>
+    </ClInclude>
+    <ClInclude Include="MultiTexture.h">
+      <Filter>01. Mgr\01. TextureMgr\Texture</Filter>
+    </ClInclude>
+    <ClInclude Include="Texture.h">
+      <Filter>01. Mgr\01. TextureMgr\Texture</Filter>
+    </ClInclude>
+    <ClInclude Include="Stage.h">
+      <Filter>01. Mgr\02. SceneMgr\Scene\Stage</Filter>
+    </ClInclude>
+    <ClInclude Include="MyTerrain.h">
+      <Filter>01. Mgr\03. ObjMgr\Obj\MyTerrain</Filter>
+    </ClInclude>
+    <ClInclude Include="CPlayer.h">
+      <Filter>01. Mgr\03. ObjMgr\Obj\Player</Filter>
+    </ClInclude>
+    <ClInclude Include="CAstarMgr.h">
+      <Filter>01. Mgr\05. AstarMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="CStage2.h">
+      <Filter>01. Mgr\02. SceneMgr\Scene\Stage2</Filter>
+    </ClInclude>
+    <ClInclude Include="CMyTerrain2.h">
+      <Filter>01. Mgr\03. ObjMgr\Obj\MyTerrain2</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="stdafx.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="Client.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="MainGame.cpp">
+      <Filter>00. MainGame</Filter>
+    </ClCompile>
+    <ClCompile Include="Device.cpp">
+      <Filter>01. Mgr\00. Device</Filter>
+    </ClCompile>
+    <ClCompile Include="TimeMgr.cpp">
+      <Filter>01. Mgr\04. TimeMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="TextureMgr.cpp">
+      <Filter>01. Mgr\01. TextureMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="SceneMgr.cpp">
+      <Filter>01. Mgr\02. SceneMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="ObjMgr.cpp">
+      <Filter>01. Mgr\03. ObjMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="Obj.cpp">
+      <Filter>01. Mgr\03. ObjMgr\Obj</Filter>
+    </ClCompile>
+    <ClCompile Include="Scene.cpp">
+      <Filter>01. Mgr\02. SceneMgr\Scene</Filter>
+    </ClCompile>
+    <ClCompile Include="MultiTexture.cpp">
+      <Filter>01. Mgr\01. TextureMgr\Texture</Filter>
+    </ClCompile>
+    <ClCompile Include="SingleTexture.cpp">
+      <Filter>01. Mgr\01. TextureMgr\Texture</Filter>
+    </ClCompile>
+    <ClCompile Include="Texture.cpp">
+      <Filter>01. Mgr\01. TextureMgr\Texture</Filter>
+    </ClCompile>
+    <ClCompile Include="Stage.cpp">
+      <Filter>01. Mgr\02. SceneMgr\Scene\Stage</Filter>
+    </ClCompile>
+    <ClCompile Include="MyTerrain.cpp">
+      <Filter>01. Mgr\03. ObjMgr\Obj\MyTerrain</Filter>
+    </ClCompile>
+    <ClCompile Include="CPlayer.cpp">
+      <Filter>01. Mgr\03. ObjMgr\Obj\Player</Filter>
+    </ClCompile>
+    <ClCompile Include="CAstarMgr.cpp">
+      <Filter>01. Mgr\05. AstarMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="CStage2.cpp">
+      <Filter>01. Mgr\02. SceneMgr\Scene\Stage2</Filter>
+    </ClCompile>
+    <ClCompile Include="CMyTerrain2.cpp">
+      <Filter>01. Mgr\03. ObjMgr\Obj\MyTerrain2</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="Client.rc">
+      <Filter>리소스 파일</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="small.ico">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="Client.ico">
+      <Filter>리소스 파일</Filter>
+    </Image>
+  </ItemGroup>
+</Project>

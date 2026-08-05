@@ -1,0 +1,21 @@
+﻿  stdafx.cpp
+  Client.cpp
+  CPlayer.cpp
+  Device.cpp
+  MainGame.cpp
+  MultiTexture.cpp
+  MyTerrain.cpp
+  Obj.cpp
+  ObjMgr.cpp
+  Scene.cpp
+  SceneMgr.cpp
+  SingleTexture.cpp
+  Stage.cpp
+  Texture.cpp
+  TextureMgr.cpp
+  TimeMgr.cpp
+  코드를 생성하고 있습니다.
+  Previous IPDB not found, fall back to full compilation.
+  All 633 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  코드를 생성했습니다.
+  Client.vcxproj -> C:\Users\tjsgh\Desktop\4차팀플\x64\Release\Client.exe
