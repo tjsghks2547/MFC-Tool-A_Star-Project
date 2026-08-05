@@ -1,14 +1,14 @@
 # MFC-Tool-A_Star-Team Project
-MFC 맵 에디터와 A* 경로탐색을 활용한 2D 타일 기반 게임 프로젝트입니다.
+MFC 맵 에디터와 A* 경로탐색을 활용한 2D 타일 기반 게임 팀 프로젝트입니다.
 <br><br>
 
 <div align="center">
  <img width="1326" height="587" alt="mfc" src="https://github.com/user-attachments/assets/e30dc723-4018-41ed-bd7c-f3766cb07153" />
 
 <br><br>
-  개발기간 : 1개월 <br><br>
-  개발인원 : 개인 <br><br>
-  작업기간 : 2024.07.~2025.08 
+  개발기간 : 14일 (약 2주) <br><br>
+  개발인원 : 2명 <br><br>
+  작업기간 : 2024.07.~2024.08 
 </div>
 
 # 동영상
